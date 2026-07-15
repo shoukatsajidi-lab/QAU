@@ -1,1 +1,6 @@
-export default function Home(){return <main><h1>CEGS University</h1><p>Release 1.0 foundation.</p></main>;}
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Footer from "@/components/Footer";
+export default function Home() {
+  return (<><Header /><Hero /><Footer /></>);
+}
