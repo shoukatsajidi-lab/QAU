@@ -1,0 +1,1 @@
+export default function Home(){return <main><h1>CEGS University</h1><p>Release 1.0 foundation.</p></main>;}
